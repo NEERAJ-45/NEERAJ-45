@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 380" width="100%" role="img" aria-labelledby="lan-t">
+<title id="lan-t">ID badge: Neeraj Surnis, Backend and Full-Stack Engineer, Thane, India</title>
+<style><![CDATA[
+.lan-swing{transform-origin:230px 0px;animation:lanSwing 3.6s ease-out 1 both}
+.lan-drift{transform-origin:230px 0px;animation:lanDrift 6s ease-in-out 3.6s infinite alternate}
+.lan-sans{font-family:'Inter','Segoe UI',Helvetica,Arial,sans-serif}
+.lan-mono{font-family:'JetBrains Mono','Fira Code',Consolas,Menlo,monospace}
+@keyframes lanSwing{0%{transform:rotate(11deg)}15%{transform:rotate(-8deg)}30%{transform:rotate(5.5deg)}45%{transform:rotate(-3.5deg)}60%{transform:rotate(2deg)}75%{transform:rotate(-1deg)}100%{transform:rotate(0deg)}}
+@keyframes lanDrift{from{transform:rotate(-0.8deg)}to{transform:rotate(0.8deg)}}
+@media (prefers-reduced-motion: reduce){.lan-swing,.lan-drift{animation:none}}
+]]></style>
+<defs>
+<linearGradient id="lan-card" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#16213f"/><stop offset="1" stop-color="#0b1020"/></linearGradient>
+<linearGradient id="lan-strap" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0e7490"/><stop offset="0.5" stop-color="#22d3ee"/><stop offset="1" stop-color="#0e7490"/></linearGradient>
+<linearGradient id="lan-chip" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fde68a"/><stop offset="1" stop-color="#d97706"/></linearGradient>
+<linearGradient id="lan-glare" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="0.5" stop-color="#fff" stop-opacity="0.18"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<linearGradient id="lan-ring" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#a78bfa"/></linearGradient>
+<clipPath id="lan-cardclip"><rect x="120" y="96" width="220" height="260" rx="16"/></clipPath>
+</defs>
+<g class="lan-swing"><g class="lan-drift">
+<rect x="222" y="-10" width="16" height="74" fill="url(#lan-strap)"/>
+<path d="M222 -10V64M230 -10V64M238 -10V64" stroke="#083344" stroke-opacity="0.35" stroke-width="1"/>
+<rect x="217" y="60" width="26" height="22" rx="5" fill="#94a3b8" stroke="#475569"/>
+<circle cx="230" cy="90" r="7" fill="none" stroke="#cbd5e1" stroke-width="3"/>
+<rect x="120" y="96" width="220" height="260" rx="16" fill="url(#lan-card)" stroke="#2a3a66" stroke-width="1.5"/>
+<rect x="216" y="104" width="28" height="7" rx="3.5" fill="#050814" stroke="#2a3a66"/>
+<rect x="136" y="124" width="28" height="22" rx="4" fill="url(#lan-chip)"/>
+<path d="M136 135h28M150 124v22" stroke="#92400e" stroke-opacity="0.5"/>
+<circle cx="230" cy="184" r="40" fill="#0b1020" stroke="url(#lan-ring)" stroke-width="3"/>
+<text class="lan-sans" x="230" y="196" text-anchor="middle" font-size="32" font-weight="800" fill="#e6edf7">NS</text>
+<text class="lan-sans" x="230" y="252" text-anchor="middle" font-size="20" font-weight="800" fill="#e6edf7">Neeraj Surnis</text>
+<text class="lan-sans" x="230" y="272" text-anchor="middle" font-size="12" font-weight="600" fill="#22d3ee">Backend / Full-Stack Engineer</text>
+<text class="lan-mono" x="230" y="291" text-anchor="middle" font-size="11" fill="#8da2c4">Payments · Fintech · Thane, India</text>
+<rect x="152.0" y="312" width="3.0" height="22" fill="#e2e8f0"/>
+<rect x="156.5" y="312" width="4.0" height="22" fill="#e2e8f0"/>
+<rect x="163.5" y="312" width="1.5" height="22" fill="#e2e8f0"/>
+<rect x="166.5" y="312" width="1.5" height="22" fill="#e2e8f0"/>
+<rect x="170.0" y="312" width="1.5" height="22" fill="#e2e8f0"/>
+<rect x="174.5" y="312" width="2.0" height="22" fill="#e2e8f0"/>
+<rect x="178.0" y="312" width="1.5" height="22" fill="#e2e8f0"/>
+<rect x="181.5" y="312" width="4.0" height="22" fill="#e2e8f0"/>
+<rect x="187.0" y="312" width="2.0" height="22" fill="#e2e8f0"/>
+<rect x="190.5" y="312" width="4.0" height="22" fill="#e2e8f0"/>
+<rect x="196.0" y="312" width="1.5" height="22" fill="#e2e8f0"/>
+<rect x="199.0" y="312" width="1.5" height="22" fill="#e2e8f0"/>
+<rect x="203.5" y="312" width="4.0" height="22" fill="#e2e8f0"/>
+<rect x="209.0" y="312" width="2.0" height="22" fill="#e2e8f0"/>
+<rect x="212.5" y="312" width="2.0" height="22" fill="#e2e8f0"/>
+<rect x="216.5" y="312" width="4.0" height="22" fill="#e2e8f0"/>
+<rect x="222.0" y="312" width="1.5" height="22" fill="#e2e8f0"/>
+<rect x="226.5" y="312" width="3.0" height="22" fill="#e2e8f0"/>
+<rect x="232.5" y="312" width="2.0" height="22" fill="#e2e8f0"/>
+<rect x="236.0" y="312" width="2.0" height="22" fill="#e2e8f0"/>
+<rect x="240.0" y="312" width="1.5" height="22" fill="#e2e8f0"/>
+<rect x="244.5" y="312" width="1.5" height="22" fill="#e2e8f0"/>
+<rect x="249.0" y="312" width="1.5" height="22" fill="#e2e8f0"/>
+<rect x="253.5" y="312" width="2.0" height="22" fill="#e2e8f0"/>
+<rect x="257.5" y="312" width="4.0" height="22" fill="#e2e8f0"/>
+<rect x="263.5" y="312" width="4.0" height="22" fill="#e2e8f0"/>
+<rect x="270.5" y="312" width="4.0" height="22" fill="#e2e8f0"/>
+<rect x="276.5" y="312" width="3.0" height="22" fill="#e2e8f0"/>
+<rect x="281.0" y="312" width="2.0" height="22" fill="#e2e8f0"/>
+<rect x="286.0" y="312" width="2.0" height="22" fill="#e2e8f0"/>
+<rect x="289.5" y="312" width="3.0" height="22" fill="#e2e8f0"/>
+<rect x="295.5" y="312" width="4.0" height="22" fill="#e2e8f0"/>
+<rect x="301.5" y="312" width="4.0" height="22" fill="#e2e8f0"/>
+<text class="lan-mono" x="230" y="348" text-anchor="middle" font-size="9" fill="#8da2c4" letter-spacing="1.5">@NEERAJ-45</text>
+<g clip-path="url(#lan-cardclip)">
+<rect x="-80" y="80" width="70" height="300" fill="url(#lan-glare)" transform="rotate(20 0 0)">
+<animate attributeName="x" values="-80;420;420" keyTimes="0;0.35;1" dur="4s" repeatCount="indefinite"/>
+</rect>
+</g>
+</g></g>
+</svg>

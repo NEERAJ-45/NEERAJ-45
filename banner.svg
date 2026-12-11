@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 480" width="100%" role="img" aria-labelledby="bnr-t bnr-d">
+<title id="bnr-t">Neeraj Surnis, backend-leaning full-stack engineer</title>
+<desc id="bnr-d">Animated banner: payments engineer in Thane, India, with a code editor showing an idempotent transfer method.</desc>
+<style><![CDATA[
+.mono{font-family:'JetBrains Mono','Fira Code',Consolas,Menlo,monospace}
+.sans{font-family:'Inter','Segoe UI',Helvetica,Arial,sans-serif}
+.kw{fill:#c084fc}.fn{fill:#38bdf8}.st{fill:#86efac}.cm{fill:#64748b}.ctx{fill:#e2e8f0}
+.pulse{animation:pulse 1.6s ease-in-out infinite}
+.r1{animation:role1 9s ease-in-out infinite}
+.r2{animation:role2 9s ease-in-out infinite}
+.r3{animation:role3 9s ease-in-out infinite}
+.cl{animation:reveal .5s ease-out backwards}
+.cursor{animation:blink 1s steps(1) infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.3}}
+@keyframes role1{0%,28%{opacity:1}33%,95%{opacity:0}100%{opacity:1}}
+@keyframes role2{0%,30%{opacity:0}35%,61%{opacity:1}66%,100%{opacity:0}}
+@keyframes role3{0%,63%{opacity:0}68%,94%{opacity:1}99%,100%{opacity:0}}
+@keyframes reveal{from{opacity:0;transform:translateX(-8px)}to{opacity:1;transform:none}}
+@keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0}}
+@media (prefers-reduced-motion: reduce){.pulse,.r1,.r2,.r3,.cl,.cursor{animation:none}}
+]]></style>
+<defs>
+<linearGradient id="bnr-bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1020"/><stop offset="1" stop-color="#111a33"/></linearGradient>
+<pattern id="bnr-grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#1e2a4a" stroke-width="1" opacity="0.6"/></pattern>
+<linearGradient id="bnr-name" gradientUnits="userSpaceOnUse" x1="60" y1="0" x2="360" y2="0" spreadMethod="reflect">
+<stop offset="0" stop-color="#38bdf8"/><stop offset="0.5" stop-color="#a78bfa"/><stop offset="1" stop-color="#f472b6"/>
+<animateTransform attributeName="gradientTransform" type="translate" from="0 0" to="600 0" dur="6s" repeatCount="indefinite"/>
+</linearGradient>
+<linearGradient id="bnr-laser" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#22d3ee" stop-opacity="0"/><stop offset="0.5" stop-color="#22d3ee" stop-opacity="0.9"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/></linearGradient>
+<radialGradient id="bnr-orb1"><stop offset="0" stop-color="#22d3ee" stop-opacity="0.28"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/></radialGradient>
+<radialGradient id="bnr-orb2"><stop offset="0" stop-color="#a78bfa" stop-opacity="0.24"/><stop offset="1" stop-color="#a78bfa" stop-opacity="0"/></radialGradient>
+<clipPath id="bnr-clip"><rect width="1200" height="480" rx="18"/></clipPath>
+</defs>
+<g clip-path="url(#bnr-clip)">
+<rect width="1200" height="480" fill="url(#bnr-bg)"/>
+<rect width="1200" height="480" fill="url(#bnr-grid)"/>
+<circle cx="980" cy="110" r="120" fill="url(#bnr-orb1)"><animate attributeName="r" values="110;135;110" dur="7s" repeatCount="indefinite"/></circle>
+<circle cx="180" cy="440" r="150" fill="url(#bnr-orb2)"><animate attributeName="r" values="140;165;140" dur="9s" repeatCount="indefinite"/></circle>
+
+<circle cx="68" cy="40" r="6" fill="#ef4444"/><circle cx="88" cy="40" r="6" fill="#f59e0b"/><circle cx="108" cy="40" r="6" fill="#10b981"/>
+
+<rect x="60" y="68" width="316" height="28" rx="14" fill="#16213f" stroke="#2a3a66"/>
+<circle class="pulse" cx="80" cy="82" r="5" fill="#10b981"/>
+<text class="mono" x="94" y="86" font-size="11" font-weight="700" fill="#e6edf7" letter-spacing="0.5">OPEN TO BACKEND / FULL-STACK ROLES</text>
+
+<text class="mono" x="60" y="146" font-size="16" fill="#8da2c4"><tspan fill="#22d3ee">$</tspan> whoami --verbose</text>
+<text class="sans" x="60" y="212" font-size="58" font-weight="800" fill="url(#bnr-name)">Neeraj Surnis</text>
+
+<g class="sans" font-size="24" font-weight="600" fill="#e6edf7">
+<text class="r1" x="60" y="262" opacity="1">Backend-leaning full-stack engineer</text>
+<text class="r2" x="60" y="262" opacity="0">Payments · Kafka · Spring Boot</text>
+<text class="r3" x="60" y="262" opacity="0">Retries, races and partial failures</text>
+</g>
+<text class="sans" x="60" y="304" font-size="15" fill="#8da2c4">Payment APIs and event-driven workflows, built for the failure</text>
+<text class="sans" x="60" y="326" font-size="15" fill="#8da2c4">cases nobody demos.</text>
+
+<g class="mono" font-size="12" fill="#e6edf7">
+<rect x="60" y="356" width="116" height="28" rx="14" fill="#16213f" stroke="#2a3a66"/><text x="118" y="374" text-anchor="middle">Thane, India</text>
+<rect x="186" y="356" width="148" height="28" rx="14" fill="#16213f" stroke="#2a3a66"/><text x="260" y="374" text-anchor="middle">Payments / Fintech</text>
+<rect x="344" y="356" width="216" height="28" rx="14" fill="#16213f" stroke="#2a3a66"/><text x="452" y="374" text-anchor="middle">Spring Boot · Kafka · Redis</text>
+</g>
+
+<g opacity="0.97">
+<rect x="630" y="70" width="510" height="340" rx="12" fill="#0d1426" stroke="#25345c"/>
+<path d="M630 82a12 12 0 0 1 12-12h486a12 12 0 0 1 12 12v22H630z" fill="#131c36"/>
+<circle cx="652" cy="87" r="5" fill="#ef4444"/><circle cx="670" cy="87" r="5" fill="#f59e0b"/><circle cx="688" cy="87" r="5" fill="#10b981"/>
+<text class="mono" x="710" y="91" font-size="12" fill="#8da2c4">TransferService.java</text>
+<text class="mono cl" x="662" y="138" font-size="15" style="white-space:pre;animation-delay:0.6s" xml:space="preserve"><tspan class="fn">@Transactional</tspan></text>
+<text class="mono cl" x="662" y="166" font-size="15" style="white-space:pre;animation-delay:0.9s" xml:space="preserve"><tspan class="kw">public </tspan><tspan class="ctx">Result </tspan><tspan class="fn">transfer</tspan><tspan class="ctx">(Req r) {</tspan></text>
+<text class="mono cl" x="662" y="194" font-size="15" style="white-space:pre;animation-delay:1.3s" xml:space="preserve"><tspan class="kw">  if </tspan><tspan class="ctx">(redis.seen(r.id()))</tspan></text>
+<text class="mono cl" x="662" y="222" font-size="15" style="white-space:pre;animation-delay:1.6s" xml:space="preserve"><tspan class="kw">    return </tspan><tspan class="ctx">redis.result(r.id());</tspan></text>
+<text class="mono cl" x="662" y="250" font-size="15" style="white-space:pre;animation-delay:2.0s" xml:space="preserve"><tspan class="ctx">  account.debit(r); </tspan><tspan class="cm">// optimistic lock</tspan></text>
+<text class="mono cl" x="662" y="278" font-size="15" style="white-space:pre;animation-delay:2.4s" xml:space="preserve"><tspan class="ctx">  outbox.save(event(r)); </tspan><tspan class="cm">// same tx</tspan></text>
+<text class="mono cl" x="662" y="306" font-size="15" style="white-space:pre;animation-delay:2.7s" xml:space="preserve"><tspan class="kw">  return </tspan><tspan class="ctx">Result.ok();</tspan></text>
+<text class="mono cl" x="662" y="334" font-size="15" style="white-space:pre;animation-delay:3.0s" xml:space="preserve"><tspan class="ctx">}</tspan></text>
+<rect class="cursor" x="676" y="321" width="9" height="18" fill="#22d3ee"/>
+</g>
+
+<rect x="0" y="0" width="1200" height="3" fill="url(#bnr-laser)"><animate attributeName="y" from="-4" to="480" dur="4.5s" repeatCount="indefinite"/></rect>
+</g>
+</svg>
